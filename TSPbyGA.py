@@ -350,7 +350,7 @@ class TSPGUI:
         
         self.status_var.set(f"Hoàn thành! Thời gian: {exec_time:.2f}s")
         self.results_text.insert(tk.END, "\nKết quả cuối cùng:\n")
-        self.results_text.insert(tk.END, f"Khoảng cách tốt nhất: {best_distance:.2f}km\n")
+        self.results_text.insert(tk.END, f"Khoảng cách tốt nhất: {best_distance:.2f}\n")
         self.results_text.insert(tk.END, f"Lộ trình: {best_route}\n")
         self.results_text.insert(tk.END, f"Thời gian thực thi: {exec_time:.2f} giây\n")
         
